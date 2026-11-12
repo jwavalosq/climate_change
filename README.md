@@ -2,6 +2,8 @@
 
 A beginner friendly story, told with real public data. No background in climate science is needed. Every hard word is explained before it is used, and every number names its source.
 
+Read the story version on the live site: https://jwavalosq.github.io/climate_change/
+
 ## The story in one paragraph
 
 The Earth, on average, is warmer now than it was in the 1880s. That is not a guess from one hot year. It shows up in decade averages, in every season, and most strongly in the far north. Carbon dioxide measured at Mauna Loa in Hawaii rose at the same time, from 315.98 parts per million in 1959 to 427.35 parts per million in 2025. In the United States, the number of weather and climate disasters costing at least 1 billion dollars rose from 33 in the 1980s to 131 in the 2010s, with 115 more in just 2020 to 2024. This project shows those three threads side by side, and it is careful about what each thread can and cannot prove.
