@@ -15,7 +15,7 @@ a { color: #1a5fb4; }
 </head>
 <body>
 <h1>Climate in Charts: Warming Trends and Extreme Events</h1>
-<p>A beginner friendly story, told with real public data. Every hard word is explained before it is used, and every number names its source.</p>
+<p>I wanted to see, for myself, what the public record actually shows about a warming planet. Not a headline, and not one hot year, but the long record, decade by decade, from the sources that keep it. Every hard word is explained before it is used, and every number names its source.</p>
 <p class="note">Source repo: <a href="https://github.com/jwavalosq/climate_change">github.com/jwavalosq/climate_change</a>. This is the published story site for this repo.</p>
 
 <h2>Chapter 1: What is a temperature anomaly?</h2>
@@ -26,21 +26,21 @@ a { color: #1a5fb4; }
 <figure><img src="charts/04_rolling_10yr_mean.png" alt="Single years and 10 year rolling mean"><figcaption>The 10 year rolling mean shows the trend more clearly than single years.</figcaption></figure>
 
 <h2>Chapter 2: Carbon dioxide, and what correlation means</h2>
-<p>CO2 means carbon dioxide, a gas in the air. ppm means parts per million. If air had one million parts, 421 ppm means 421 of them are CO2. Mauna Loa is a NOAA station in Hawaii, far from most factories and cities, so it gives a clean background reading.</p>
+<p>CO2 means carbon dioxide, a gas in the air. ppm means parts per million. If air had one million parts, 421 ppm means 421 of them are CO2. Mauna Loa is a NOAA station in Hawaii, far from most factories and cities, so it gives a clean background reading. CO2 there rose from 315.98 ppm in 1959 to 427.35 ppm in 2025.</p>
 <figure><img src="charts/05_co2_annual.png" alt="CO2 at Mauna Loa annual mean"><figcaption>Source: NOAA Global Monitoring Laboratory, Mauna Loa. 1959: 315.98 ppm. 2025: 427.35 ppm.</figcaption></figure>
-<p>Correlation is a number from minus 1 to plus 1 that says whether two series move together. Near plus 1 means when one goes up, the other usually goes up too. For 1959 to 2023, the correlation between annual CO2 and annual temperature anomaly is 0.964, a strong positive value.</p>
+<p>Correlation is a number from minus 1 to plus 1 that says whether two series move together. Near plus 1 means when one goes up, the other usually goes up too. For 1959 to 2023, the correlation between annual CO2 and annual temperature anomaly is 0.964, a strong positive value. I state it as correlation, not as proof of sole cause, because that distinction matters.</p>
 <figure><img src="charts/07_co2_vs_temperature_scatter.png" alt="Scatter of CO2 versus temperature anomaly"><figcaption>Each dot is one year.</figcaption></figure>
 <figure><img src="charts/06_co2_and_temperature_dual.png" alt="CO2 and temperature together"><figcaption>CO2 and temperature rose together. Correlation alone does not prove a sole cause. This project states that plainly.</figcaption></figure>
 
 <h2>Chapter 3: Extreme events in the United States</h2>
-<p>A billion-dollar disaster is a weather or climate event whose total direct losses reached at least 1 billion US dollars. Costs here are CPI adjusted, which means adjusted for inflation, so a dollar in 1980 and a dollar in 2024 are compared on a fairer basis. This dataset covers the United States only, and only events over the line. It does not count every storm or fire.</p>
+<p>A billion-dollar disaster is a weather or climate event whose total direct losses reached at least 1 billion US dollars. Costs here are CPI adjusted, which means adjusted for inflation, so a dollar in 1980 and a dollar in 2024 are compared on a fairer basis. This dataset covers the United States only, and only events over the line. It does not count every storm or fire. The count rose from 33 events in the 1980s to 131 in the 2010s, with 115 more in just 2020 to 2024.</p>
 <figure><img src="charts/08_disasters_count_by_year.png" alt="Billion dollar disasters count by year"><figcaption>Source: NOAA NCEI, Billion-Dollar Disasters archive, 1980 to 2024, 403 events.</figcaption></figure>
 <figure><img src="charts/09_disasters_cost_by_decade.png" alt="Total disaster cost by decade"><figcaption>Total, 1980 to 2024: about 2,917.6 billion dollars, CPI adjusted. Deaths listed: 16,941.</figcaption></figure>
 <figure><img src="charts/10_disasters_by_type_count.png" alt="Disasters by type count"><figcaption>Severe storms are most frequent: 203 of 403 events.</figcaption></figure>
 <figure><img src="charts/11_disasters_by_type_cost.png" alt="Disasters by type cost"><figcaption>Tropical cyclones cost the most in total: about 1,543 billion dollars, from only 67 events. Costliest single event: Hurricane Katrina, 2005, about 201.3 billion dollars. Deadliest listed: Hurricane Maria, 2017, 2,981 deaths.</figcaption></figure>
 
 <h2>Chapter 4: Not everywhere warms at the same pace</h2>
-<p>A hemisphere is one half of the Earth. A latitude band is a strip around the globe, for example 64N to 90N, the far north including the Arctic.</p>
+<p>A hemisphere is one half of the Earth. A latitude band is a strip around the globe, for example 64N to 90N, the far north including the Arctic. The far north warmed about 3.1 times as much as the globe, and every season warmed too.</p>
 <figure><img src="charts/13_hemisphere_comparison.png" alt="Northern versus southern hemisphere"><figcaption>Source: NASA GISTEMP zonal means.</figcaption></figure>
 <figure><img src="charts/14_arctic_vs_global.png" alt="Far north versus global"><figcaption>Comparing 2014 to 2023 with 1880 to 1889: global rise about 1.14 degrees, northern hemisphere about 1.51, southern hemisphere about 0.78, far north about 3.55, about 3.1 times the global rise.</figcaption></figure>
 <figure><img src="charts/15_seasonal_comparison.png" alt="Seasonal comparison"><figcaption>Every season is warmer in 2014 to 2023 than in 1880 to 1889.</figcaption></figure>
@@ -48,7 +48,7 @@ a { color: #1a5fb4; }
 <h2>Chapter 5: Two original checks</h2>
 <p>Check 1, warming pace: each decade mean minus the previous decade mean. The linear trend is 0.079 degrees per decade since 1880, 0.195 per decade since 1980, and 0.235 per decade since 2000. Recent decades warmed faster than the long run average.</p>
 <figure><img src="charts/03_decade_change_pace.png" alt="Decade change pace"><figcaption>Decade over decade change in the decade average.</figcaption></figure>
-<p>Check 2, cost versus frequency: total cost divided by event count, by decade. The average cost per event was 6.66 billion dollars in the 1980s, 5.88 in the 1990s, 9.28 in the 2000s, 7.59 in the 2010s, and 6.49 in 2020 to 2024. It bounces, it does not climb steadily, while the count climbs from 33 to 131 to 115 in five years. So the total cost rise in this dataset is driven mainly by more events, not by a steady rise in the average cost of each event.</p>
+<p>Check 2, cost versus frequency: total cost divided by event count, by decade. The average cost per event was 6.66 billion dollars in the 1980s, 5.88 in the 1990s, 9.28 in the 2000s, 7.59 in the 2010s, and 6.49 in 2020 to 2024. It bounces, it does not climb steadily, while the count climbs from 33 to 131 to 115 in five years. So the total cost rise in this dataset is driven mainly by more events, not by a steady rise in the average cost of each event. That is the finding I am proudest of, because it changes what preparation should look like.</p>
 <figure><img src="charts/12_cost_per_event_by_decade.png" alt="Average cost per event by decade"><figcaption>Original cost versus frequency check, NOAA NCEI data, CPI adjusted.</figcaption></figure>
 
 <h2>Honest cuts, and what the data does not show</h2>
@@ -62,5 +62,6 @@ a { color: #1a5fb4; }
 <li>Zonal values for 2024 (1.28 degrees) and 2025 (1.18 degrees) come from the current NASA file, not the repo file, which ends in 2023. They are reported separately, never mixed into a repo decade mean.</li>
 </ul>
 <p>Sources: NASA GISTEMP, NOAA Global Monitoring Laboratory Mauna Loa, NOAA NCEI Billion-Dollar Disasters archive. Full URLs and coverage dates are in data/raw/PROVENANCE.md in the project folder. Notebooks, processed tables, and scripts are in the same project folder.</p>
+<p>If you take one thing from this story, let it be this: warming shows up in decade averages, CO2 rose alongside it, and US disasters became more frequent, each with its source named and its limits stated.</p>
 </body>
 </html>
